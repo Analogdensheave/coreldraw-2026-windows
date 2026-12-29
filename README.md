@@ -32,7 +32,6 @@ The 2026 release leans on AI features that run inside the suite: text-to-vector 
 
 ## Features
 
-
 - **Vector illustration and layout:** CorelDRAW covers bezier drawing, curve shaping, symmetry, perspective and multipage layout, with styles and style sets that update every object linked to them.
 - **AI text-to-vector and text-to-image:** A prompt generates editable vector shapes or bitmap artwork inside the app, drawing on the AI credits included with the license.
 - **Background removal and masking:** AI masking selects subjects automatically and the background-removal tool cuts a clean transparent edge without hand-drawn paths.
@@ -135,7 +134,6 @@ Use the download button on this page — it opens the CorelDRAW Graphics Suite 2
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -143,9 +141,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: coreldraw 2026 · coreldraw 2026 free download · coreldraw 2026 full version · coreldraw 2026 offline installer · coreldraw 2026 windows 11 · coreldraw 2026 windows 10 · coreldraw 2026 setup · coreldraw 2026 x64*
 
 ## Credits
 

@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 CorelDRAW Graphics Suite 2026 is the current release of Corel's design package for Windows. The December 2026 update is version 27.3, the third patch of the 2026 line after 27.1 in July and 27.2 in September. A license covers the full set of desktop tools: CorelDRAW for vector illustration and page layout, Corel PHOTO-PAINT for pixel work, Corel Font Manager for typeface handling, and CorelDRAW Web for browser access on subscription plans.
@@ -27,7 +27,7 @@ The 2026 release leans on AI features that run inside the suite: text-to-vector 
 ![Corel PHOTO-PAINT in the 2026 suite running the Remove background tool on a photo](screenshots/coreldraw-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -139,7 +139,7 @@ Use the download button on this page — it opens the CorelDRAW Graphics Suite 2
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_coreldraw-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
